@@ -1,15 +1,13 @@
-package com.biffo89.troublebrewing.models;
+package com.fred4106.troublebrewing.models;
 
-import com.biffo89.troublebrewing.TroubleBrewingPlugin;
+import com.fred4106.troublebrewing.TroubleBrewingPlugin;
 import net.runelite.api.Client;
 import net.runelite.api.GameObject;
-import net.runelite.api.InventoryID;
 import net.runelite.api.ItemContainer;
 import net.runelite.client.game.ItemManager;
 import net.runelite.client.ui.overlay.outline.ModelOutlineRenderer;
 
 import java.awt.*;
-import java.util.Arrays;
 
 public class SweetgrubMound extends HighlightModel {
 

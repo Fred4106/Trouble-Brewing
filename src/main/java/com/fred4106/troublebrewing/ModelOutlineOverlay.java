@@ -1,8 +1,7 @@
-package com.biffo89.troublebrewing;
+package com.fred4106.troublebrewing;
 
-import com.biffo89.troublebrewing.models.HighlightModel;
+import com.fred4106.troublebrewing.models.HighlightModel;
 import com.google.inject.Inject;
-import net.runelite.api.*;
 import net.runelite.client.game.ItemManager;
 import net.runelite.client.ui.overlay.Overlay;
 import net.runelite.client.ui.overlay.OverlayLayer;

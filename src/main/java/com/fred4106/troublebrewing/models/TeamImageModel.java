@@ -1,7 +1,6 @@
-package com.biffo89.troublebrewing.models;
+package com.fred4106.troublebrewing.models;
 
-import com.biffo89.troublebrewing.TroubleBrewingPlugin;
-import lombok.extern.slf4j.Slf4j;
+import com.fred4106.troublebrewing.TroubleBrewingPlugin;
 import net.runelite.api.Client;
 import net.runelite.api.GameObject;
 import net.runelite.api.Perspective;

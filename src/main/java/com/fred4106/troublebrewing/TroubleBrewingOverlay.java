@@ -1,12 +1,10 @@
-package com.biffo89.troublebrewing;
+package com.fred4106.troublebrewing;
 
 import com.google.inject.Inject;
 import net.runelite.api.*;
-import net.runelite.api.widgets.Widget;
 import net.runelite.client.ui.ColorScheme;
 import net.runelite.client.ui.overlay.*;
 import net.runelite.client.ui.overlay.components.LineComponent;
-import net.runelite.client.util.Text;
 
 import java.awt.*;
 

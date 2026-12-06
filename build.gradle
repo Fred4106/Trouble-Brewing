@@ -14,7 +14,7 @@ repositories {
 }
 
 def runeLiteVersion = 'latest.release'
-def pluginMainClass = 'com.biffo89.troublebrewing.TroubleBrewingPluginTest'
+def pluginMainClass = 'com.fred4106.troublebrewing.TroubleBrewingPluginTest'
 
 dependencies {
 	compileOnly group: 'net.runelite', name:'client', version: runeLiteVersion
@@ -27,8 +27,8 @@ dependencies {
 	testImplementation group: 'net.runelite', name:'jshell', version: runeLiteVersion
 }
 
-group = 'com.biffo89.troublebrewing'
-version = '1.0-SNAPSHOT'
+group = 'com.fred4106.troublebrewing'
+version = '1.0'
 sourceCompatibility = '1.8'
 
 tasks.withType(JavaCompile) {

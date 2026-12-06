@@ -1,4 +1,4 @@
-package com.biffo89.troublebrewing;
+package com.fred4106.troublebrewing;
 
 import lombok.Getter;
 import net.runelite.api.Client;
